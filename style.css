@@ -458,7 +458,7 @@ body { font-family: Inter, Arial, Helvetica, sans-serif; }
 /* Round 34 — professional focus and background only */
 .professional-focus { padding-top:65px; }
 .focus-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:38px 48px; margin-top:30px; }
-.focus-item svg { display:block; width:100%; height:78px; margin:0 auto 15px; }
+.focus-item svg { display:block; width:100%; height:125px; margin:0 auto 15px; }
 .focus-item h3 { font-weight:600; }
 .focus-item p { margin:8px 0 0; color:var(--muted); font-size:16px; line-height:1.65; }
 .professional-background { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); gap:50px; }
@@ -469,7 +469,7 @@ body { font-family: Inter, Arial, Helvetica, sans-serif; }
 @media (max-width:650px) {
  .professional-focus { padding-top:42px; }
  .focus-grid,.professional-background { grid-template-columns:1fr; gap:28px; }
- .focus-item svg { height:60px; margin-bottom:12px; }
+ .focus-item svg { height:96px; margin-bottom:12px; }
  .focus-item p,.background-copy { font-size:15px; }
  .professional-background > div:first-child h2 { font-size:25px; }
  .background-education h2 { font-size:20px; }
@@ -481,9 +481,9 @@ body { font-family: Inter, Arial, Helvetica, sans-serif; }
 #focus::after, #projects::after, #education::after { content:""; position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:calc(min(100vw,1280px) - 80px); height:1px; background:var(--line); }
 #projects { padding-top:58px; }
 #projects .context { margin:22px 0 10px; }
-#projects .project { grid-template-columns:120px minmax(0,1fr); gap:16px; padding:10px 0 0; border:0; }
+#projects .project { grid-template-columns:140px minmax(0,1fr); gap:16px; padding:10px 0 0; border:0; }
 #projects .project-thumb { aspect-ratio:1.08; display:flex; align-items:center; justify-content:center; }
-#projects .project-thumb svg { width:86%; height:auto; }
+#projects .project-thumb svg { width:100%; height:auto; }
 #projects .project-category { font-size:16px; color:var(--muted); margin:0 0 7px; }
 #projects .project h3 { font-weight:600; }
 #projects .project .desc, #projects .project .status { font-size:16px; margin:5px 0; }
@@ -494,7 +494,7 @@ body { font-family: Inter, Arial, Helvetica, sans-serif; }
  #focus, #projects, #education { padding-bottom:40px; }
  #projects { padding-top:40px; }
  #focus::after, #projects::after, #education::after { width:calc(100% - 48px); }
- #projects .project { grid-template-columns:70px minmax(0,1fr); gap:13px; }
+ #projects .project { grid-template-columns:82px minmax(0,1fr); gap:13px; }
  #projects .project h3 { font-size:17px; }
  #projects .project .desc { font-size:14px; }
  #projects .project-category, #projects .project .status { font-size:13px; }
