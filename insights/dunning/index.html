@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Insurance Dunning Process | Alvin Nicholas Al Jonak</title>
   <link rel="icon" type="image/png" href="../../favicon.png">
-  <link rel="stylesheet" href="../../style.css?v=5">
+  <link rel="stylesheet" href="../../style.css?v=30">
 </head>
-<body>
+<body id="top">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../../">Alvin Nicholas Al Jonak</a>
-      <nav aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <nav id="main-nav" aria-label="Main navigation">
         <a href="../../#about">About</a>
         <a href="../../#projects">Projects</a>
         <a href="../../#education">Education</a>
@@ -30,9 +31,25 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      © 2026 Alvin Nicholas Al Jonak
+    <div class="wrap footer-navigation">
+      <span>© 2026 Alvin Nicholas Al Jonak</span>
+      <a class="back-to-top" href="#top">Back to Top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('main-nav');
+  function setMenu(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+  }
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setMenu(false); toggle.focus(); }
+  });
+  document.addEventListener('click', event => { if (!event.target.closest('.site-header')) setMenu(false); });
+  window.matchMedia('(max-width:760px)').addEventListener('change', () => setMenu(false));
+</script>
 </body>
 </html>
