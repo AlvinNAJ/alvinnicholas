@@ -1,49 +1,279 @@
-:root{color-scheme:dark;--bg:#090909;--fg:#f4f4f4;--muted:#b1b1b1;--line:#292929;--header-height:5.5rem}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-height) + 1rem)}
-body{margin:0;padding-top:var(--header-height);background:var(--bg);color:var(--fg);font:17px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-header,main,footer{max-width:1120px;margin:auto;padding-inline:32px}
-header{
-  position:fixed;
-  inset:0 0 auto;
-  z-index:1;
-  height:var(--header-height);
-  background:var(--bg);
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-  border-bottom:1px solid var(--line);
-}
-a{color:inherit;text-decoration:none}
-a:hover{text-decoration:underline}
-a:focus-visible{outline:2px solid white;outline-offset:5px}
-.brand{font-weight:650}
-nav{display:flex;gap:24px;font-size:14px;color:var(--muted)}
-section{display:grid;grid-template-columns:1fr 1.55fr;gap:48px;padding-block:76px;border-bottom:1px solid var(--line)}
-small{font-size:11px;letter-spacing:1.6px;color:#a0a0a0}
-h1,h2{font-size:clamp(30px,4vw,48px);line-height:1.15;letter-spacing:-1.6px;margin:12px 0}
-h3{font-size:24px;line-height:1.35;margin:12px 0}
-p{color:var(--muted);margin:0 0 18px}
-article{border:1px solid var(--line);padding:26px;border-radius:10px}
-article a{font-size:14px;font-weight:600}
-footer{padding-block:26px;color:#999;font-size:13px}
-.publication{max-width:780px;padding-block:65px}
-.publication h1{margin-block:20px}
-.publication h2{font-size:26px;margin-top:40px}
-.publication .back{display:block;margin-bottom:40px;font-size:14px}
-@media(max-width:650px){header,main,footer{padding-inline:22px}
-nav{gap:clamp(10px,2.7vw,18px)}
-section{grid-template-columns:1fr;gap:22px;padding-block:48px}}
-
-.contact-link{text-decoration:underline}
-
-@media (max-width:430px){
-  :root{--header-height:6rem}
-  header{flex-direction:column;align-items:stretch;justify-content:center;gap:6px}
-  nav{justify-content:flex-end}
+:root {
+  --dark: #151515;
+  --muted: #626262;
+  --line: #dedede;
+  --header-height: 65px;
 }
 
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 15px);
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  padding-top: var(--header-height);
+  color: #171717;
+  background: white;
+  font: 15px/1.65 Arial, Helvetica, sans-serif;
+}
+
+main { flex: 1; }
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+a:focus-visible {
+  outline: 2px solid #71869a;
+  outline-offset: 4px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-inline: 36px;
+}
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 5;
+  height: var(--header-height);
+  border-bottom: 1px solid #343434;
+}
+
+.site-header,
+.intro {
+  background: var(--dark);
+  color: white;
+}
+
+.site-header .wrap {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand { font-weight: 600; }
+
+nav {
+  display: flex;
+  gap: 28px;
+  color: #ddd;
+  font-size: 13px;
+}
+
+.intro .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(160px, 24vw, 240px);
+  align-items: center;
+  gap: clamp(32px, 7.6vw, 76px);
+  padding-block: 64px 72px;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  letter-spacing: -.7px;
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.role {
+  margin: 12px 0 20px;
+  font-size: 16px;
+}
+
+.bio {
+  max-width: 530px;
+  margin: 0 0 15px;
+  color: #ccc;
+}
+
+.industries {
+  margin: 0 0 18px;
+  color: #aaa;
+  font-size: 13px;
+}
+
+.portrait {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border: 1px solid #414141;
+  background: #292929;
+}
+
+.projects { padding-top: 52px; }
+
+.context {
+  margin: 10px 0 30px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project {
+  position: relative;
+  display: grid;
+  grid-template-columns: 24% minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  padding: 24px 44px 24px 0;
+  border-block: 1px solid var(--line);
+}
+
+.domain {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.type,
+.status {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.status { margin: 5px 0 0; }
+
+h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.project-arrow {
+  position: absolute;
+  top: 24px;
+  right: 4px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 54px 58px;
+}
+
+.contact p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.link-note {
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.site-footer {
+  background: var(--dark);
+  color: #bbb;
+  font-size: 12px;
+}
+
+.site-footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 24px;
+}
+
+.publication {
+  max-width: 760px;
+  padding-block: 64px 72px;
+}
+
+.publication .back {
+  display: inline-block;
+  margin-bottom: 26px;
+}
+
+.publication .type { margin-bottom: 8px; }
+
+.independence {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .wrap { padding-inline: 22px; }
+
+  nav {
+    gap: 14px;
+    font-size: 12px;
+  }
+
+  .intro .wrap {
+    grid-template-columns: minmax(0, 1fr) 100px;
+    gap: 18px;
+    padding-block: 38px;
+  }
+
+  h1 { font-size: 28px; }
+  .role, .bio { font-size: 14px; }
+  .projects { padding-top: 36px; }
+
+  .project {
+    grid-template-columns: 25% minmax(0, 1fr);
+    gap: 12px;
+    padding-right: 22px;
+  }
+
+  .contact, .publication { padding-block: 38px; }
+
+  .site-footer .wrap {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-header .wrap { gap: 8px; }
+  nav { gap: 10px; }
+  .intro .wrap, .project { grid-template-columns: 1fr; }
+  .portrait { width: 100px; }
+
+  .contact {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
