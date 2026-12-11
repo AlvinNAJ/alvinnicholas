@@ -1,29 +1,122 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dunning in Insurance | Alvin Nicholas Al Jonak</title><style>
-:root{--ink:#172a2c;--muted:#58686a;--line:#dce4df;--green:#285b50;--pale:#f1f5f1;--paper:#fcfcfa;--warm:#f6f1e7;--amber:#795b2b}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}a{color:var(--green);text-underline-offset:4px}header{border-bottom:1px solid var(--line);background:#fff}nav{max-width:1120px;margin:auto;padding:21px 30px;display:flex;justify-content:space-between;align-items:center;gap:16px}nav a{text-decoration:none;color:var(--ink);font-size:13px}nav .name{font-weight:650;font-size:15px}main{max-width:1080px;margin:auto;padding:40px 30px 60px}.back{font-size:13px;text-decoration:none}.hero{padding:40px 0 30px;border-bottom:1px solid var(--line)}.eyebrow,.num,.label{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green)}h1{font-size:clamp(38px,6vw,66px);letter-spacing:-.05em;line-height:1.04;margin:17px 0 20px;max-width:900px;font-weight:650}h2{font-size:clamp(23px,3vw,31px);letter-spacing:-.035em;line-height:1.2;margin:8px 0 20px}h3{font-size:17px;line-height:1.4;margin:0 0 7px}.sub{font-size:20px;line-height:1.5;color:var(--muted);max-width:720px;margin:0 0 22px}.meta{font-size:12px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}.meta span+span:before{content:'·';margin-right:12px}.layout{display:grid;grid-template-columns:175px minmax(0,1fr);gap:42px;padding-top:32px}.toc{position:sticky;top:24px;align-self:start;padding:7px 0}.toc a{display:block;color:var(--muted);font-size:13px;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}.toc a:hover{color:var(--green)}section{padding:13px 0 35px;margin-bottom:25px;border-bottom:1px solid var(--line)}p{margin:0 0 14px;max-width:75ch}.small,figcaption{font-size:12px;line-height:1.5;color:var(--muted)}figure{margin:22px 0 14px}figcaption{margin-top:12px}.entity{padding:19px;border:1px solid var(--line);border-radius:8px;background:#fff}.policy{max-width:310px;margin:auto;background:var(--pale);border:1px solid #c9d9cf;border-radius:6px;padding:12px;text-align:center;font-weight:650}.branch{height:28px;display:block;width:100%}.premiums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.premium{border:1px solid var(--line);border-radius:6px;padding:12px;text-align:center}.premium strong{display:block;font-size:20px}.premium small{color:var(--muted)}.premium .state{display:block;font-size:12px;font-weight:650;margin-top:3px}.overdue{color:var(--amber)}.paid{color:var(--green)}.consider{display:grid;grid-template-columns:145px 1fr;gap:16px;border-top:1px solid var(--line);padding:16px 0}.consider h3{font-size:15px}.consider p{margin:0;font-size:15px}.law{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0 12px}.law div{background:var(--pale);padding:17px;border-radius:6px}.law p{font-size:14px;margin:8px 0 0}.flow{border:1px solid var(--line);border-radius:8px;padding:22px;background:#fff}.flowhead{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;margin-bottom:10px}.flowrow{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}.step{position:relative;background:var(--pale);border:1px solid #cbd9d1;border-radius:6px;padding:13px 15px;min-height:64px}.step strong{font-size:15px;display:block;line-height:1.4}.step small,.out small{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:4px}.out{position:relative;border-left:2px solid #b0bbb1;padding:8px 12px;background:#f8f9f7;font-size:13px;line-height:1.45}.out:before{position:absolute;content:'';height:1px;width:30px;background:#b0bbb1;top:50%;left:-32px}.out.warn{border-color:#b59762;background:var(--warm)}.out.warn:before{background:#b59762}.down{width:calc((100% - 30px)*.565);height:31px;display:grid;place-items:center;color:var(--green);font-size:19px;line-height:1}.down span{font-size:10px;margin-left:10px;display:inline;color:var(--muted)}.last .step{background:var(--green);border-color:var(--green);color:white}.last .step small{color:#e2eee8}.follow{margin-top:16px;padding:13px;border-top:1px solid var(--line);font-size:13px}.rationale{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:18px}.rationale div{border-top:2px solid var(--green);padding-top:10px}.rationale p{font-size:14px;margin:0}.risk{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;text-align:left}.risk th{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding:12px 12px 12px 0;border-bottom:1px solid #b9c9bf}.risk td{padding:13px 12px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}.risk td:first-child{width:39%;font-weight:600}.conclusion{margin-top:20px;padding:18px 20px;background:var(--pale);border-left:3px solid var(--green);font-size:16px}.refs{font-size:12px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:23px 30px;font-size:12px;color:var(--muted);max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:15px}@media(max-width:760px){main{padding:23px 20px 40px}nav{padding:17px 20px}.layout{display:block;padding-top:22px}.toc{position:static;display:flex;flex-wrap:wrap;gap:6px 15px;margin-bottom:24px}.toc .label{width:100%}.toc a{padding:4px 0}.hero{padding-top:27px}.sub{font-size:18px}.consider{grid-template-columns:1fr;gap:4px}.law,.rationale{grid-template-columns:1fr}.flow{padding:12px}.flowrow,.flowhead{grid-template-columns:1.1fr 1fr;gap:16px}.out:before{width:16px;left:-18px}.step{padding:10px}.step strong{font-size:13px}.step small,.out small{font-size:11px}.out{font-size:12px;padding:8px}.down{width:calc((100% - 16px)*.524)}.premium{padding:10px 6px}.premium strong{font-size:17px}.meta{gap:7px}.meta span+span:before{margin-right:7px}}@media print{body{background:white}nav,.toc,.back,footer{display:none}.layout{display:block}main{padding:0}section,figure{break-inside:avoid}.hero{padding:0 0 20px}}
-
-/* Preserve content; change visual hierarchy and page composition. */
-body{font-feature-settings:'kern';-webkit-font-smoothing:antialiased} .entity,.flow,.premium,.policy,.step,.out,.law div,.conclusion{border-radius:0;box-shadow:none} .hero h1{max-width:none} .branch path{stroke:var(--line)} .out:before{background:var(--line)} .risk th,.risk td{overflow-wrap:break-word} a:focus-visible{outline:2px solid currentColor;outline-offset:4px} .law h3{margin-top:5px} .flow figcaption{margin-bottom:0} .meta span+span:before{content:'·'}
-@media(max-width:480px){.flowrow,.flowhead{grid-template-columns:1fr 1fr}.flowrow{gap:12px}.out:before{width:12px;left:-14px}.down{width:calc((100% - 12px)/2)}.meta{display:block}.meta span{display:inline}.meta span+span:before{margin:0 6px}.risk td,.risk th{padding-right:7px}.risk{font-size:13px}}
- 
-:root{--ink:#25251f;--muted:#6d6a60;--line:#cfc9bd;--green:#76563c;--pale:#f0ece3;--paper:#faf8f3;--warm:#f0e5d7;--amber:#875b34}body{font:18px/1.65 Georgia,'Times New Roman',serif}header{background:var(--paper)}nav{max-width:970px;padding:24px 30px}nav a,.back,.meta,.eyebrow,.num,.label,figcaption,.small,.refs,footer,.toc{font-family:Arial,sans-serif}nav .name{font-family:Georgia,serif;font-size:18px;font-weight:400}main{max-width:900px;padding:34px 32px 70px}.hero{padding:42px 0 28px;border-bottom:1px solid var(--ink)}h1{font-size:clamp(39px,6.6vw,65px);letter-spacing:-.043em;font-weight:400;line-height:1.04;margin:18px 0}.sub{font-family:Georgia,serif;font-size:22px;max-width:700px;line-height:1.4}.meta{font-size:11px}.layout{display:block;padding-top:0}.toc{position:static;display:flex;flex-wrap:wrap;gap:12px 25px;border-bottom:1px solid var(--line);margin:0 0 30px;padding:14px 0}.toc .label{display:none}.toc a{border:0;padding:0;font-size:12px;color:var(--ink)}article{max-width:740px;margin:auto}section{padding:12px 0 34px;margin-bottom:32px}.num{letter-spacing:.06em;font-weight:400;font-size:11px}h2{font-size:32px;font-weight:400;letter-spacing:-.025em;margin:10px 0 18px}h3{font-size:19px;font-weight:400}.entity{padding:21px 0 14px;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);background:transparent}.policy{background:transparent;border:0;border-bottom:1px solid var(--line);font-weight:400;font-family:Arial,sans-serif;font-size:13px}.premium{border:0;border-top:1px solid var(--line);text-align:left;padding:13px 10px 8px}.premium+.premium{border-left:1px solid var(--line);padding-left:22px}.premium strong{font-size:33px;font-weight:400}.premium small,.state{font-family:Arial,sans-serif;font-size:12px}.consider{grid-template-columns:150px 1fr;gap:22px;padding:17px 0}.consider h3{font-size:18px}.consider p{font-size:17px}.law{gap:22px}.law div{background:transparent;padding:12px 0;border-top:1px solid var(--line)}.law div .label{border:0;padding:0}.law p{font-size:15px}.flow{border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:18px 0;background:transparent;font-family:Arial,sans-serif}.step{background:transparent;border:1px solid var(--line);padding:15px}.out,.out.warn{background:transparent;border-left:1px solid var(--line)}.last .step{background:var(--ink);border-color:var(--ink)}.rationale{gap:24px}.rationale div{border-top:1px solid var(--ink)}.rationale p{font-size:16px}.risk{font-family:Arial,sans-serif;font-size:13px}.conclusion{background:transparent;border:0;border-top:1px solid var(--ink);padding:18px 0;font-size:20px;line-height:1.5}.refs{line-height:1.55}.follow{font-size:13px}footer{max-width:900px}@media(max-width:760px){main{padding:22px 20px 45px}.hero{padding:30px 0 24px}.toc{gap:8px 18px}.sub{font-size:20px}.consider{grid-template-columns:1fr;gap:6px}.law{grid-template-columns:1fr;gap:8px}.premium+.premium{padding-left:12px}h2{font-size:28px}.premium strong{font-size:27px}}
-
-
-/* Editorial left-hand reading navigation */
-main{max-width:1160px}
-.hero{max-width:100%;}
-.hero h1{max-width:830px}
-.layout{display:grid;grid-template-columns:minmax(170px,210px) minmax(0,740px);justify-content:space-between;gap:clamp(34px,6vw,82px);padding-top:34px;align-items:start}
-article{max-width:740px;width:100%;margin:0;grid-column:2;grid-row:1;min-width:0}
-.toc{grid-column:1;grid-row:1;position:sticky;top:32px;align-self:start;display:block;margin:0;padding:5px 20px 10px 0;border:0;border-right:1px solid var(--line);max-height:calc(100vh - 64px);overflow-y:auto}
-.toc .label{display:block;color:var(--muted);font-size:10px;font-weight:400;letter-spacing:.13em;margin-bottom:12px}
-.toc a{display:block;color:var(--muted);font-size:12px;line-height:1.55;border:0;padding:9px 0;text-decoration:none;transition:color .15s ease}
-.toc a:hover,.toc a[aria-current="location"]{color:var(--ink)}
-.toc a[aria-current="location"]{font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
-@media(max-width:850px){main{max-width:900px}.layout{display:block;padding-top:0}.toc{position:static;display:flex;flex-wrap:wrap;gap:5px 18px;max-height:none;overflow:visible;margin:0 0 25px;padding:13px 0;border:0;border-bottom:1px solid var(--line)}.toc .label{display:block;width:100%;margin:0 0 3px}.toc a{padding:4px 0}article{margin:auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toc a{transition:none}}
-@media print{.layout{display:block}.toc{display:none}}
-</style></head><body id="top"><header><nav><a class="name" href="https://alvinnaj.github.io/alvinnicholas/">Alvin Nicholas Al Jonak</a><a href="https://alvinnaj.github.io/alvinnicholas/#projects">Projects &amp; Perspectives</a></nav></header><main><a class="back" href="https://alvinnaj.github.io/alvinnicholas/#projects">← Back to projects</a><div class="hero"><div class="eyebrow">Insurance · Process Design</div><h1>Understanding the Insurance Dunning Process</h1><p class="sub">From an overdue annual premium to a contractual decision: the considerations, process logic and controls behind premium collection.</p><div class="meta"><span>Professional perspective</span><span>German insurance context</span><span>Annual subsequent premiums</span></div></div><div class="layout"><aside class="toc" aria-label="Page contents"><div class="label">On this page</div><a href="#understanding">01 Business understanding</a><a href="#considerations">02 Design considerations</a><a href="#design">03 Process design</a><a href="#risks">04 Risks &amp; controls</a></aside><article>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Understanding the Insurance Dunning Process | Alvin Nicholas Al Jonak</title>
+  <link rel="icon" type="image/png" href="../../favicon.png">
+  <link rel="stylesheet" href="../../style.css?v=37">
+  <style>
+/* Publication layout — site identity inherited from the shared stylesheet. */
+.publication-page{padding-block:42px 72px;min-width:0}
+.publication-page .back{display:inline-block;font-size:15px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}
+.publication-page .hero{padding:42px 0 34px;border-bottom:1px solid var(--line)}
+.publication-page .hero h1{max-width:950px;margin:12px 0 20px}
+.publication-page .eyebrow,.publication-page .num,.publication-page .label{font-size:12px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:var(--muted)}
+.publication-page .sub{max-width:760px;margin:0 0 20px;font-size:19px;line-height:1.6;color:var(--muted)}
+.publication-page .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.publication-page .meta span+span::before{content:'·';margin-right:14px}
+.publication-page .layout{display:grid;grid-template-columns: minmax(170px,210px) minmax(0,800px);gap:clamp(35px,6vw,82px);justify-content:space-between;align-items:start;padding-top:38px}
+.publication-page article{min-width:0;width:100%}
+.publication-page .toc{position:sticky;top:calc(var(--header-height) + 32px);max-height:calc(100vh - var(--header-height) - 48px);overflow-y:auto;align-self:start;padding:5px 20px 10px 0;border-right:1px solid var(--line)}
+.publication-page .toc .label{display:block;margin-bottom:12px}
+.publication-page .toc a{display:block;font-size:14px;line-height:1.55;padding:9px 0;color:var(--muted)}
+.publication-page .toc a[aria-current="location"]{font-weight:600;color:var(--dark);text-decoration:underline;text-underline-offset:5px}
+.publication-page section{padding:0 0 34px;margin-bottom:38px;border-bottom:1px solid var(--line)}
+.publication-page h2{margin:10px 0 20px}
+.publication-page h3{margin:0 0 8px;font-size:17px;font-weight:600}
+.publication-page article p{margin:0 0 15px}
+.publication-page figure{margin:24px 0 18px}
+.publication-page figcaption,.publication-page .small,.publication-page .refs{font-size:13px;line-height:1.6;color:var(--muted)}
+.publication-page figcaption{margin-top:13px}
+.publication-page .entity{padding:20px 0 14px;border-block:1px solid var(--line)}
+.publication-page .policy{max-width:310px;margin:auto;border-bottom:1px solid var(--line);padding:10px;text-align:center;font-size:14px;font-weight:500}
+.publication-page .branch{height:28px;display:block;width:100%}
+.publication-page .branch path{stroke:#888}
+.publication-page .premiums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.publication-page .premium{border-top:1px solid var(--line);padding:12px 10px 8px}
+.publication-page .premium+.premium{border-left:1px solid var(--line);padding-left:22px}
+.publication-page .premium strong{display:block;font:400 33px/1.35 Georgia,'Times New Roman',serif}
+.publication-page .premium small{color:var(--muted);font-size:13px}
+.publication-page .premium .state{display:block;font-size:13px;font-weight:600;margin:3px 0}
+.publication-page .paid{color:#444}
+.publication-page .overdue{color:#171717;text-decoration:underline;text-underline-offset:3px}
+.publication-page .consider{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;border-top:1px solid var(--line);padding:17px 0}
+.publication-page .consider p{margin:0;font-size:16px}
+.publication-page .consider p.small{font-size:13px}
+.publication-page .law{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:16px 0}
+.publication-page .law>div{border-top:1px solid var(--line);padding:12px 0}
+.publication-page .law h3{margin-top:6px}
+.publication-page .law p{font-size:14px}
+.publication-page .flow{border-top:1px solid var(--dark);border-bottom:1px solid var(--line);padding:18px 0}
+.publication-page .flowhead,.publication-page .flowrow{display:grid;grid-template-columns:1.3fr minmax(0,1fr);gap:30px}
+.publication-page .flowhead{margin-bottom:10px}
+.publication-page .flowrow{align-items:center}
+.publication-page .step{position:relative;border:1px solid #bdbdbd;padding:15px;min-height:64px}
+.publication-page .step strong{font-size:15px;display:block;line-height:1.4;font-weight:600}
+.publication-page .step small,.publication-page .out small{display:block;color:var(--muted);font-size:13px;line-height:1.5;margin-top:4px}
+.publication-page .out{position:relative;border-left:1px solid #999;padding:8px 12px;font-size:14px;line-height:1.45}
+.publication-page .out::before{position:absolute;content:'';height:1px;width:30px;background:#aaa;top:50%;left:-31px}
+.publication-page .out.warn{border-left:2px solid #666}
+.publication-page .down{width:calc((100% - 30px)*.565);min-height:34px;display:flex;justify-content:center;align-items:center;gap:9px;color:var(--muted);font-size:19px;line-height:1.2}
+.publication-page .down span{font-size:11px}
+.publication-page .last .step{background:var(--dark);border-color:var(--dark);color:white}
+.publication-page .last .step small{color:#ddd}
+.publication-page .follow{margin-top:16px;padding:13px 0;border-top:1px solid var(--line);font-size:14px}
+.publication-page .rationale{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:20px}
+.publication-page .rationale>div{border-top:1px solid var(--dark);padding-top:12px}
+.publication-page .rationale p{font-size:15px;margin:0}
+.publication-page .risk{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55;text-align:left;overflow-wrap:break-word}
+.publication-page .risk th{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:12px 12px 12px 0;border-bottom:1px solid #aaa}
+.publication-page .risk td{padding:13px 12px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.publication-page .risk td:first-child{width:39%;font-weight:600}
+.publication-page .conclusion{margin-top:24px;padding-top:18px;border-top:1px solid var(--dark);font-size:17px;line-height:1.65}
+.publication-page .refs a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){
+ .publication-page .layout{display:block;padding-top:0}
+ .publication-page .toc{position:static;display:flex;flex-wrap:wrap;gap:5px 18px;max-height:none;overflow:visible;margin:0 0 30px;padding:15px 0;border:0;border-bottom:1px solid var(--line)}
+ .publication-page .toc .label{width:100%;margin:0}
+ .publication-page .toc a{font-size:13px;padding:4px 0}
+}
+@media(max-width:650px){
+ .publication-page{padding-block:28px 45px}
+ .publication-page .hero{padding:28px 0 24px}
+ .publication-page .sub{font-size:17px}
+ .publication-page .meta{font-size:12px;gap:5px 9px}
+ .publication-page .meta span+span::before{margin-right:9px}
+ .publication-page section{padding-bottom:26px;margin-bottom:30px}
+ .publication-page .consider,.publication-page .law,.publication-page .rationale{grid-template-columns:1fr;gap:8px}
+ .publication-page .flowrow,.publication-page .flowhead{grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);gap:16px}
+ .publication-page .step{padding:10px}
+ .publication-page .step strong,.publication-page .out{font-size:13px}
+ .publication-page .step small,.publication-page .out small{font-size:11px}
+ .publication-page .out{padding:8px}
+ .publication-page .out::before{width:16px;left:-17px}
+ .publication-page .down{width:calc((100% - 16px)*.524)}
+ .publication-page .premium+.premium{padding-left:12px}
+ .publication-page .premium strong{font-size:27px}
+ .publication-page .risk{font-size:13px}
+ .publication-page .risk td,.publication-page .risk th{padding-right:7px}
+}
+@media(max-width:390px){.publication-page .flowrow,.publication-page .flowhead{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.publication-page .out::before{width:12px;left:-13px}.publication-page .down{width:calc((100% - 12px)/2)}}
+@media print{body{padding-top:0}.site-header,.site-footer,.publication-page .toc,.publication-page .back{display:none}.publication-page .layout{display:block}.publication-page{padding:0}.publication-page figure{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../">Alvin Nicholas Al Jonak</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="../../#about">About</a>
+        <a href="../../#focus">Focus</a>
+        <a href="../../#projects">Projects</a>
+        <a href="../../#education">Background</a>
+        <a href="../../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+<main class="wrap publication-page"><a class="back" href="../../#projects">← Back to projects</a><div class="hero"><div class="eyebrow">Insurance · Process Design</div><h1>Understanding the Insurance Dunning Process</h1><p class="sub">From an overdue annual premium to a contractual decision: the considerations, process logic and controls behind premium collection.</p><div class="meta"><span>Professional perspective</span><span>German insurance context</span><span>Annual subsequent premiums</span></div></div><div class="layout"><aside class="toc" aria-label="Page contents"><div class="label">On this page</div><a href="#understanding">01 Business understanding</a><a href="#considerations">02 Design considerations</a><a href="#design">03 Process design</a><a href="#risks">04 Risks &amp; controls</a></aside><article>
 <section id="understanding"><div class="num">01 / Business understanding</div><h2>Annual premium collection within an ongoing contract</h2><p>Dunning (Mahnwesen) manages overdue premiums, with the aim of recovering payment and resolving outstanding obligations. In insurance, non-payment can also have consequences for the contract and the insurer’s obligation to pay claims.</p><p>Consider a continuing insurance contract with an annual payment frequency. The first annual premium was settled, but the premium for the following insurance year is overdue. The insurer must manage the unpaid annual obligation without treating non-payment as automatic termination or loss of cover.</p><figure class="entity"><div class="policy">Insurance policy · Continuing contract</div><svg class="branch" viewBox="0 0 300 28" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0 V12 H75 V28 M150 12 H225 V28" stroke="#9bafa3" fill="none" vector-effect="non-scaling-stroke"/></svg><div class="premiums"><div class="premium"><small>Year 1 · Initial annual premium</small><strong>€120</strong><span class="state paid">Settled</span><small>Due 1 January 2025</small></div><div class="premium"><small>Year 2 · Subsequent annual premium</small><strong>€120</strong><span class="state overdue">Overdue</span><small>Due 1 January 2026</small></div></div><figcaption>Fictional example as of 15 January 2026. One continuing policy, one unpaid annual premium of €120. The financial obligation and the status of the contract must be evaluated separately.</figcaption></figure></section>
 <section id="considerations"><div class="num">02 / Design considerations</div><h2>What needs to be established before designing the process?</h2><div class="consider"><h3>Regulatory scope</h3><div><p>First and subsequent premiums require different legal treatment. Annual payment frequency does not itself determine the classification: the example assumes a subsequent premium under the same continuing contract, not the first premium of a new contract.</p><div class="law"><div><div class="label">§ 37 VVG</div><h3>Initial premium</h3><p>Withdrawal may be possible while payment is outstanding, subject to statutory conditions, including responsibility for non-payment.</p></div><div><div class="label">§ 38 VVG</div><h3>Subsequent premium</h3><p>A qualifying notice in text form must specify a payment period of at least two weeks and itemise arrears, interest and costs, as applicable, and explain the legal consequences.</p></div></div><p class="small">Scope: annually payable subsequent premiums under the general German VVG rules; monthly instalments and product-specific requirements are outside this model.</p></div></div><div class="consider"><h3>Payment evidence</h3><p>A failed collection attempt does not establish that the annual premium remains unpaid. A later transfer, partial payment or allocation error can change the outstanding balance. For a €120 annual obligation with €40 correctly allocated, assess the remaining €80, not the original €120.</p></div><div class="consider"><h3>Annual billing &amp; contract status</h3><p>Confirm the annual due date, the billing period and whether the same insurance contract continues. A full year’s premium may be outstanding at once; the process must not assume monthly instalments or wait for another billing cycle before evaluating arrears.</p></div><div class="consider"><h3>Communication history</h3><p>Distinguish a courtesy reminder from a legally qualifying notice. The amount, content, receipt and deadline of that notice matter when assessing the next action.</p></div><div class="consider"><h3>Process ownership</h3><p>Define who reconciles exceptions, validates legal eligibility and authorises contractual actions. Billing, policy administration and claims need consistent information.</p></div></section>
 <section id="design"><div class="num">03 / Process design</div><h2>A proposed process for annual subsequent premiums</h2><p>I would start at the annual premium due date and design the process around the current outstanding balance, communication history and contractual state, rather than a fixed sequence of messages.</p><figure class="flow"><div class="flowhead"><div class="label">Main path</div><div class="label">Alternative outcomes</div></div>
@@ -32,6 +125,30 @@ article{max-width:740px;width:100%;margin:0;grid-column:2;grid-row:1;min-width:0
 <div class="flowrow"><div class="step"><strong>03 · Issue qualifying notice</strong><small>Specify the current arrears, statutory consequences and payment deadline; establish receipt before escalation.</small></div><div class="out warn"><strong>Notice not valid or evidenced</strong><small>Hold escalation; investigate or correct.</small></div></div><div class="down" aria-hidden="true">↓ <span>Valid deadline elapsed</span></div>
 <div class="flowrow"><div class="step"><strong>04 · Revalidate eligibility</strong><small>Check current arrears, default and contractual conditions.</small></div><div class="out"><strong>Paid → resolve</strong><small>Changed amount or disputed status → review.</small></div></div><div class="down" aria-hidden="true">↓ <span>Eligible for decision</span></div>
 <div class="flowrow last"><div class="step"><strong>05 · Contractual decision</strong><small>Human approval before termination in this proposed model.</small></div><div class="out warn"><strong>Not approved → hold</strong><small>Resolve uncertainty and reassess.</small></div></div><div class="follow"><strong>After termination:</strong> continue monitoring relevant payments. Under § 38(3) VVG, settlement of the relevant outstanding amount within the applicable one-month period can render termination ineffective; the claims consequences under § 38(2) remain unaffected. Route such cases for contractual review.</div><figcaption>Conceptual design, not an actual insurer’s workflow. Payment changes may interrupt the main path at any stage. The annual billing frequency does not determine the formal notice period. This model uses a separate termination decision; the statute also permits a combined notice and termination under specified conditions.</figcaption></figure><div class="rationale"><div><h3>Why revalidate?</h3><p>Information used to send a reminder may no longer be accurate when a contractual decision is due.</p></div><div><h3>Why human approval?</h3><p>For a consequential decision, a short review may be proportionate to the cost of an incorrect termination.</p></div></div></section>
-<section id="risks"><div class="num">04 / Risks &amp; controls</div><h2>Where the process can fail</h2><table class="risk"><thead><tr><th>Operational risk</th><th>Proposed control</th></tr></thead><tbody><tr><td>Incorrect annual balance or billing period</td><td>Validate the due date, contract continuity and allocated payments before initiating dunning.</td></tr><tr><td>Customer pursued after payment</td><td>Reconcile across available payment channels; hold cases with unreliable data.</td></tr><tr><td>Duplicate or invalid notice</td><td>Maintain communication history, validate content and record the applicable deadline.</td></tr><tr><td>Incorrect contractual decision</td><td>Recheck current arrears and legal eligibility; record the approval.</td></tr><tr><td>Payment after termination</td><td>Monitor the statutory payment window and review contract and claims status separately.</td></tr><tr><td>Exceptions left unresolved</td><td>Assign an owner and monitor the age of outstanding exceptions.</td></tr></tbody></table><div class="conclusion"><strong>My perspective:</strong> the quality of dunning is not measured by the number of reminders or terminations alone. I would assess premium recovery alongside incorrect communications, unresolved exceptions and the validity of contractual decisions.</div></section><div class="refs"><p><strong>Public legal references:</strong> <a href="https://www.gesetze-im-internet.de/vvg_2008/__37.html">§ 37 VVG — Initial premiums</a> · <a href="https://www.gesetze-im-internet.de/vvg_2008/__38.html">§ 38 VVG — Subsequent premiums</a>. Consulted 11 December 2026.</p><p>Independent professional perspective. Examples and models are illustrative and do not represent any employer’s processes or views. This is an operational design discussion, not legal advice.</p></div></article></div></main><footer><span>© 2026 Alvin Nicholas Al Jonak</span><a href="#top">Back to top ↑</a></footer><script>
-(()=>{const links=[...document.querySelectorAll('.toc a[href^="#"]')];const sections=links.map(a=>document.getElementById(a.hash.slice(1)));let pending=false;function update(){let active=0;const offset=Math.min(150,window.innerHeight*.22);sections.forEach((section,i)=>{if(section&&section.getBoundingClientRect().top<=offset)active=i;});if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4)active=sections.length-1;links.forEach((a,i)=>{if(i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});pending=false;}function schedule(){if(!pending){pending=true;requestAnimationFrame(update);}}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);update();})();
-</script></body></html>
+<section id="risks"><div class="num">04 / Risks &amp; controls</div><h2>Where the process can fail</h2><table class="risk"><thead><tr><th>Operational risk</th><th>Proposed control</th></tr></thead><tbody><tr><td>Incorrect annual balance or billing period</td><td>Validate the due date, contract continuity and allocated payments before initiating dunning.</td></tr><tr><td>Customer pursued after payment</td><td>Reconcile across available payment channels; hold cases with unreliable data.</td></tr><tr><td>Duplicate or invalid notice</td><td>Maintain communication history, validate content and record the applicable deadline.</td></tr><tr><td>Incorrect contractual decision</td><td>Recheck current arrears and legal eligibility; record the approval.</td></tr><tr><td>Payment after termination</td><td>Monitor the statutory payment window and review contract and claims status separately.</td></tr><tr><td>Exceptions left unresolved</td><td>Assign an owner and monitor the age of outstanding exceptions.</td></tr></tbody></table><div class="conclusion"><strong>My perspective:</strong> the quality of dunning is not measured by the number of reminders or terminations alone. I would assess premium recovery alongside incorrect communications, unresolved exceptions and the validity of contractual decisions.</div></section><div class="refs"><p><strong>Public legal references:</strong> <a href="https://www.gesetze-im-internet.de/vvg_2008/__37.html">§ 37 VVG — Initial premiums</a> · <a href="https://www.gesetze-im-internet.de/vvg_2008/__38.html">§ 38 VVG — Subsequent premiums</a>. Consulted 11 December 2026.</p><p>Independent professional perspective. Examples and models are illustrative and do not represent any employer’s processes or views. This is an operational design discussion, not legal advice.</p></div></article></div></main>
+<footer class="site-footer">
+    <div class="wrap footer-navigation">
+      <span>© 2026 Alvin Nicholas Al Jonak</span>
+      <a class="back-to-top" href="#top">Back to Top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('main-nav');
+  function setMenu(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+  }
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setMenu(false); toggle.focus(); }
+  });
+  document.addEventListener('click', event => { if (!event.target.closest('.site-header')) setMenu(false); });
+  window.matchMedia('(max-width:760px)').addEventListener('change', () => setMenu(false));
+</script>
+<script>
+(()=>{const links=[...document.querySelectorAll('.toc a[href^="#"]')];const sections=links.map(a=>document.getElementById(a.hash.slice(1)));let pending=false;function update(){let active=0;const offset=(document.querySelector(".site-header")?.getBoundingClientRect().height||0)+35;sections.forEach((section,i)=>{if(section&&section.getBoundingClientRect().top<=offset)active=i;});if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4)active=sections.length-1;links.forEach((a,i)=>{if(i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});pending=false;}function schedule(){if(!pending){pending=true;requestAnimationFrame(update);}}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);update();})();
+</script>
+</body>
+</html>
