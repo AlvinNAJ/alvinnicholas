@@ -35,3 +35,20 @@ section{grid-template-columns:1fr;gap:22px;padding-block:48px}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
 }
+/* Sticky navigation */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+@media (max-width: 650px) {
+    section {
+        scroll-margin-top: 145px;
+    }
+}
