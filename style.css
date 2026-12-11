@@ -403,3 +403,18 @@ h3 { font-size:19px; line-height:1.4; margin:0 0 5px; }
  .contact { padding-block:48px; align-items:flex-start; flex-direction:column; }
  .education-timeline p { font-size:15px; } h3 { font-size:18px; }
 }
+
+/* Mobile navigation disclosure */
+.menu-toggle { display:none; }
+@media (max-width:760px) {
+  :root { --header-height:72px; }
+  .site-header .wrap { flex-direction:row; align-items:center; justify-content:space-between; gap:12px; }
+  .site-header .brand { font-size:15px; }
+  .site-header .menu-toggle { display:inline-flex; align-items:center; gap:8px; padding:10px 0 10px 8px; border:0; background:transparent; color:white; font:inherit; font-size:14px; cursor:pointer; }
+  .site-header .menu-toggle svg { width:20px; height:20px; }
+  .site-header nav { position:absolute; top:100%; left:0; right:0; display:none; flex-direction:column; gap:0; padding:8px 24px 16px; background:var(--dark); border-bottom:1px solid #444; }
+  .site-header nav.is-open { display:flex; }
+  .site-header nav a { display:block; padding:12px 0; font-size:16px; border-bottom:1px solid #333; }
+  .site-header nav a:last-child { border-bottom:0; }
+}
+.menu-toggle:focus-visible { outline:2px solid #aaa; outline-offset:3px; }
