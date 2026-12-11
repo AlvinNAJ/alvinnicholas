@@ -450,3 +450,7 @@ body { font-family: Inter, Arial, Helvetica, sans-serif; }
 .education-timeline li:last-child { padding-bottom:0; }
 .education-timeline h3 { line-height:1.3; margin-bottom:0; }
 .education-timeline p { line-height:1.4; margin-top:1px; }
+
+/* Round 30 — homepage footer navigation */
+.site-footer .footer-navigation { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.back-to-top { flex-shrink:0; white-space:nowrap; padding-block:6px; }
