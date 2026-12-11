@@ -425,3 +425,21 @@ body { font-family: Inter, Arial, Helvetica, sans-serif; }
 .brand, nav, h3, .domain { font-weight:500; }
 .bio { line-height:1.8; }
 .desc, .education-timeline p { line-height:1.75; }
+
+/* Round 27 — approved compact education and contact heading */
+.education { padding-top:56px; }
+.education h2 { font-size:24px; }
+.education-timeline { margin-top:20px; }
+.education-timeline li { padding:0 0 16px 21px; }
+.education-timeline li:last-child { padding-bottom:0; }
+.education-timeline li::before { top:9px; width:6px; height:6px; }
+.education-timeline li:not(:last-child)::after { left:2.5px; top:15px; bottom:-9px; }
+.education-timeline h3 { font-size:17px; font-weight:600; }
+.education-timeline p { font-size:14px; line-height:1.6; margin:3px 0 0; }
+.contact h2 { font-size:22px; }
+@media(max-width:650px) {
+ .education { padding-top:40px; }
+ .education h2 { font-size:22px; }
+ .education-timeline h3 { font-size:16px; }
+ .contact h2 { font-size:20px; }
+}
