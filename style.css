@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
 :root {
   --dark: #151515;
   --muted: #626262;
@@ -418,3 +419,9 @@ h3 { font-size:19px; line-height:1.4; margin:0 0 5px; }
   .site-header nav a:last-child { border-bottom:0; }
 }
 .menu-toggle:focus-visible { outline:2px solid #aaa; outline-offset:3px; }
+
+/* Round 24 — typography refinement only */
+body { font-family: Inter, Arial, Helvetica, sans-serif; }
+.brand, nav, h3, .domain { font-weight:500; }
+.bio { line-height:1.8; }
+.desc, .education-timeline p { line-height:1.75; }
