@@ -1,9 +1,20 @@
-:root{color-scheme:dark;--bg:#090909;--fg:#f4f4f4;--muted:#b1b1b1;--line:#292929;--header-offset:calc(1.8rem + 73px)}
+:root{color-scheme:dark;--bg:#090909;--fg:#f4f4f4;--muted:#b1b1b1;--line:#292929;--header-height:5.5rem}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:var(--header-offset)}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-height) + 1rem)}
+body{margin:0;padding-top:var(--header-height);background:var(--bg);color:var(--fg);font:17px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 header,main,footer{max-width:1120px;margin:auto;padding-inline:32px}
-header{position:sticky;top:0;z-index:1;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:28px;border-bottom:1px solid var(--line)}
+header{
+  position:fixed;
+  inset:0 0 auto;
+  z-index:1;
+  height:var(--header-height);
+  background:var(--bg);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  border-bottom:1px solid var(--line);
+}
 a{color:inherit;text-decoration:none}
 a:hover{text-decoration:underline}
 a:focus-visible{outline:2px solid white;outline-offset:5px}
@@ -28,27 +39,11 @@ section{grid-template-columns:1fr;gap:22px;padding-block:48px}}
 .contact-link{text-decoration:underline}
 
 @media (max-width:430px){
-  :root{--header-offset:calc(1.8rem + 85px)}
-  header{gap:8px;padding-block:16px;flex-wrap:wrap}
+  :root{--header-height:6rem}
+  header{flex-direction:column;align-items:stretch;justify-content:center;gap:6px}
+  nav{justify-content:flex-end}
 }
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-}
-/* Sticky navigation */
-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: var(--bg);
-}
-
-section {
-    scroll-margin-top: 100px;
-}
-
-@media (max-width: 650px) {
-    section {
-        scroll-margin-top: 145px;
-    }
 }
