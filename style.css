@@ -443,3 +443,10 @@ body { font-family: Inter, Arial, Helvetica, sans-serif; }
  .education-timeline h3 { font-size:16px; }
  .contact h2 { font-size:20px; }
 }
+
+/* Round 28 — education spacing only */
+.education-timeline { margin-top:16px; }
+.education-timeline li { padding-bottom:10px; }
+.education-timeline li:last-child { padding-bottom:0; }
+.education-timeline h3 { line-height:1.3; margin-bottom:0; }
+.education-timeline p { line-height:1.4; margin-top:1px; }
